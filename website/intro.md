@@ -19,7 +19,7 @@ Use the following checklist to guide the reporting process. Instructions and scr
   - [ ] Productivity
   - [ ] Dissemination
   - [ ] Collaboration
-  - [ ] Citation Benchmarking
+  - [ ] Citation benchmarking
 - [ ] Prepare report
   -  [ ] Narrative
   -  [ ] Appendix
